@@ -1,29 +1,57 @@
 # Sabiq Aijaz
 
-Automation & AI Engineer based in Bengaluru. I build production-grade LLM systems and agentic pipelines — not demos.
+### AI Engineer · Agentic Systems · LLM Infrastructure
 
-Currently working as an Automation Solutions Engineer at Brillio (client: Puma), designing and deploying enterprise RPA solutions with UiPath. Outside of work, I'm building toward AI engineering roles focused on LLM infrastructure, multi-agent systems, and cloud-native deployment.
-
----
-
-## What I'm building
-
-**[StoreGuard AI](https://github.com/sabiq-aijaz/storeguard-ai)** — Autonomous multi-agent system that monitors a mock e-commerce store, detects operational anomalies, reasons through root causes with a LangGraph agent, and delivers severity-coded alerts to Discord. Stack: LangGraph · FastAPI · n8n · Ollama · Docker Compose.
-
-**[SQL LLM Agent](https://github.com/sabiq-aijaz/sql-llm-agent)** — Schema-grounded natural language to PostgreSQL pipeline. Uses LangChain for SQL generation and DSPy + Phi-3 for deterministic validation — intentionally separating creative generation from structured judgment. Stack: LangChain · DSPy · FastAPI · Streamlit · PostgreSQL.
+> I don't build chatbots. I build **autonomous systems that reason, act, and self-correct** — production-grade agentic pipelines, not weekend demos.
 
 ---
 
-## Stack
+## 🧠 What I obsess over
 
-**AI/ML:** LangChain · LangGraph · DSPy · RAG · Ollama · FastAPI
-**Automation:** UiPath · n8n · Python
-**Cloud/DevOps:** Azure · Docker · GitHub Actions
-**Backend:** Node.js · PostgreSQL · MongoDB
+- **Agentic AI** — multi-agent orchestration, planner–executor loops, tool-calling agents, human-in-the-loop approval gates
+- **LLM Infrastructure** — inference serving, quantization, model cascades, semantic caching, cost-aware routing
+- **RAG that actually works** — schema-grounded generation, retrieval evals, hallucination guards
+- **MCP & tool ecosystems** — custom Model Context Protocol servers that give agents real capabilities
+- **LLMOps & Evals** — observability with Langfuse, chaos-style agent testing, deterministic validation layers
+- **Local-first AI** — Ollama, open-weight models, zero-API-key architectures that run anywhere
 
 ---
 
+## 🚀 Flagship builds
 
-## Connect
+### 🛡️ [StoreGuard AI](https://github.com/sabiq-aijaz/storeguard-ai)
+**Autonomous multi-agent ops copilot.** Monitors a live e-commerce store, detects operational anomalies, *reasons through root causes* with a LangGraph agent graph, and fires severity-coded alerts to Discord — no human in the loop until one is needed.
+
+`LangGraph` `FastAPI` `n8n` `Ollama` `Docker Compose`
+
+### 🗃️ [SQL LLM Agent](https://github.com/sabiq-aijaz/sql-llm-agent)
+**Natural language → PostgreSQL, with a judgment layer.** LangChain handles creative SQL generation; DSPy + Phi-3 acts as a deterministic validator. The architecture bet: *separate generation from verification* — the same principle behind every serious agentic system today.
+
+`LangChain` `DSPy` `FastAPI` `Streamlit` `PostgreSQL`
+
+
+
+## ⚙️ Arsenal
+
+| Layer | Tools |
+|---|---|
+| **Agents & Orchestration** | LangGraph · LangChain · DSPy · MCP · n8n |
+| **Models & Inference** | Ollama · vLLM · open-weight LLMs · LoRA/QLoRA · quantization |
+| **Retrieval & Data** | RAG pipelines · vector DBs · PostgreSQL · MongoDB |
+| **Serving & APIs** | FastAPI · Node.js · Streamlit |
+| **Cloud & DevOps** | Azure · Docker · GitHub Actions · Terraform (learning in public) |
+| **Enterprise Automation** | UiPath (REFramework, Orchestrator, queue architectures) · Python |
+
+---
+
+## 📈 The trajectory
+
+RPA taught me how enterprises *actually* run. Now I'm fusing that with LLMs — because the next decade of automation isn't rule-based bots, it's **agents that reason**. Every project above is a deliberate step toward AI engineering roles in LLM systems, multi-agent infrastructure, and cloud-native deployment.
+
+---
+
+## 🔗 Connect
 
 [LinkedIn](https://www.linkedin.com/in/sabiq-aijaz) · [Portfolio](https://www.sabiq-aijaz.in) · [Blog](https://medium.com/@bhatsabiq9) · bhatsabiq9@gmail.com
+
+*Open to conversations about agentic architectures, LLM infra, and why your RAG pipeline is probably lying to you.*
