@@ -3,7 +3,7 @@
 **AI engineer in progress, automation engineer by trade.** I build LLM systems that check their own work, because the model won't do it for you.
 
 <p align="center">
-  <img src="./gif.gif" alt="Pixel art of someone coding at a desk at night" width="600" />
+  <img src="./gif.gif" alt="Pixel art of someone coding at a desk at night" />
 </p>
 I got here through RPA: UiPath bots, SAP screens and business processes held together by one spreadsheet nobody dares touch. It taught me that the happy path is the easy part. Now I bring that same suspicion to agents and RAG.
 
