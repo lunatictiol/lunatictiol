@@ -1,57 +1,46 @@
-# Sabiq Aijaz
+# Hey, I'm Sabiq 👋
 
-### AI Engineer · Agentic Systems · LLM Infrastructure
+**AI engineer in progress, automation engineer by trade.** I build LLM systems that check their own work, because the model won't do it for you.
 
-> I don't build chatbots. I build **autonomous systems that reason, act, and self-correct** — production-grade agentic pipelines, not weekend demos.
+<p align="center">
+  <img src="./gif.gif" alt="Pixel art of someone coding at a desk at night" width="600" />
+</p>
+I got here through RPA: UiPath bots, SAP screens and business processes held together by one spreadsheet nobody dares touch. It taught me that the happy path is the easy part. Now I bring that same suspicion to agents and RAG.
 
----
+## Stuff I've built
 
-## 🧠 What I obsess over
+### 📚 [HALO](https://github.com/lunatictiol/halo)
+Ask it something about 1,000 arXiv papers. It answers with the paper, section and page, or tells you it doesn't know. If the evidence looks weak, it rewrites the query and tries again.
 
-- **Agentic AI** — multi-agent orchestration, planner–executor loops, tool-calling agents, human-in-the-loop approval gates
-- **LLM Infrastructure** — inference serving, quantization, model cascades, semantic caching, cost-aware routing
-- **RAG that actually works** — schema-grounded generation, retrieval evals, hallucination guards
-- **MCP & tool ecosystems** — custom Model Context Protocol servers that give agents real capabilities
-- **LLMOps & Evals** — observability with Langfuse, chaos-style agent testing, deterministic validation layers
-- **Local-first AI** — Ollama, open-weight models, zero-API-key architectures that run anywhere
+It gets **84% of 2,891 benchmark questions right**, running on a 6 GB laptop GPU. The same 8B model writes and grades the answers, so take that with some salt. The README covers the caveats.
 
----
+`LangGraph` `Qdrant` `BM25 + reranking` `FastAPI` `Ollama`
 
-## 🚀 Flagship builds
-
-### 🛡️ [StoreGuard AI](https://github.com/sabiq-aijaz/storeguard-ai)
-**Autonomous multi-agent ops copilot.** Monitors a live e-commerce store, detects operational anomalies, *reasons through root causes* with a LangGraph agent graph, and fires severity-coded alerts to Discord — no human in the loop until one is needed.
-
-`LangGraph` `FastAPI` `n8n` `Ollama` `Docker Compose`
-
-### 🗃️ [SQL LLM Agent](https://github.com/sabiq-aijaz/sql-llm-agent)
-**Natural language → PostgreSQL, with a judgment layer.** LangChain handles creative SQL generation; DSPy + Phi-3 acts as a deterministic validator. The architecture bet: *separate generation from verification* — the same principle behind every serious agentic system today.
+### 🗃️ [SQL LLM Agent](https://github.com/lunatictiol/sql-llm-agent)
+Plain English in, PostgreSQL out. One model writes the query and a second one tries to reject it: made-up columns, dodgy joins and anything that isn't a `SELECT` get blocked.
 
 `LangChain` `DSPy` `FastAPI` `Streamlit` `PostgreSQL`
 
+### 🛡️ [StoreGuard AI](https://github.com/lunatictiol/storeguard-ai)
+Checks a mock online store every 5 minutes, spots odd prices, bad ratings and dead stock, works out a likely cause, then posts it to Discord.
 
+`LangGraph` `n8n` `FastAPI` `Ollama`
 
-## ⚙️ Arsenal
+### ⚔️ [LLM Battle Arena](https://github.com/lunatictiol/llm-battle-arena)
+Two local models invent wizards and fight each other with spells. Llama plays it safe. Mistral opens with the most expensive fireball it can afford. Still in development, and entirely necessary.
 
-| Layer | Tools |
+`React` `FastAPI` `Ollama`
+
+## What I work with
+
+| | |
 |---|---|
-| **Agents & Orchestration** | LangGraph · LangChain · DSPy · MCP · n8n |
-| **Models & Inference** | Ollama · vLLM · open-weight LLMs · LoRA/QLoRA · quantization |
-| **Retrieval & Data** | RAG pipelines · vector DBs · PostgreSQL · MongoDB |
-| **Serving & APIs** | FastAPI · Node.js · Streamlit |
-| **Cloud & DevOps** | Azure · Docker · GitHub Actions · Terraform (learning in public) |
-| **Enterprise Automation** | UiPath (REFramework, Orchestrator, queue architectures) · Python |
+| **Most days** | Python · LangGraph · LangChain · Ollama · n8n · UiPath |
+| **When the project needs it** | FastAPI · Go · Docker · PostgreSQL · Azure Functions · Azure Pipelines |
+| **Next on the list** | MCP servers · LoRA fine-tuning · vLLM · Terraform |
 
----
+## Come say hi
 
-## 📈 The trajectory
+I'm always up for talking about agents, evals, or why your RAG pipeline is probably lying to you.
 
-RPA taught me how enterprises *actually* run. Now I'm fusing that with LLMs — because the next decade of automation isn't rule-based bots, it's **agents that reason**. Every project above is a deliberate step toward AI engineering roles in LLM systems, multi-agent infrastructure, and cloud-native deployment.
-
----
-
-## 🔗 Connect
-
-[LinkedIn](https://www.linkedin.com/in/sabiq-aijaz) · [Portfolio](https://www.sabiq-aijaz.in) · [Blog](https://medium.com/@bhatsabiq9) · bhatsabiq9@gmail.com
-
-*Open to conversations about agentic architectures, LLM infra, and why your RAG pipeline is probably lying to you.*
+[LinkedIn](https://www.linkedin.com/in/sabiq-aijaz) · [Portfolio](https://www.sabiq-aijaz.in) · [Blog](https://medium.com/@bhatsabiq9) · [Email](mailto:bhatsabiq9@gmail.com)
