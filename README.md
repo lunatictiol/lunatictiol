@@ -35,6 +35,7 @@ Two local models invent wizards and fight each other with spells. Llama plays it
 <p align="center">
   <img src="./languages.png" alt="Pixel art of someone coding at a desk at night" />
 </p>
+
 | | |
 |---|---|
 | **Most days** | Python · LangGraph · LangChain · Ollama · n8n · UiPath |
