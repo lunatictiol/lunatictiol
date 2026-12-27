@@ -32,7 +32,9 @@ Two local models invent wizards and fight each other with spells. Llama plays it
 `React` `FastAPI` `Ollama`
 
 ## What I work with
-
+<p align="center">
+  <img src="./languages.png" alt="Pixel art of someone coding at a desk at night" />
+</p>
 | | |
 |---|---|
 | **Most days** | Python · LangGraph · LangChain · Ollama · n8n · UiPath |
@@ -40,9 +42,7 @@ Two local models invent wizards and fight each other with spells. Llama plays it
 | **Next on the list** | MCP servers · LoRA fine-tuning · vLLM · Terraform |
 
 ## Come say hi
-<p align="center">
-  <img src="./languages.png" alt="Pixel art of someone coding at a desk at night" />
-</p>
+
 I'm always up for talking about agents, evals, or why your RAG pipeline is probably lying to you.
 
 [LinkedIn](https://www.linkedin.com/in/sabiq-aijaz) · [Portfolio](https://www.sabiq-aijaz.in) · [Blog](https://medium.com/@bhatsabiq9) · [Email](mailto:bhatsabiq9@gmail.com)
