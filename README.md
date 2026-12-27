@@ -41,7 +41,7 @@ Two local models invent wizards and fight each other with spells. Llama plays it
 
 ## Come say hi
 <p align="center">
-  <img src="./language.png" alt="Pixel art of someone coding at a desk at night" />
+  <img src="./languages.png" alt="Pixel art of someone coding at a desk at night" />
 </p>
 I'm always up for talking about agents, evals, or why your RAG pipeline is probably lying to you.
 
